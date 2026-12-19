@@ -6,21 +6,13 @@
   <title>{% if page.title %}{{ page.title }} · {{ site.title }}{% else %}{{ site.title }} — {{ site.description }}{% endif %}</title>
   <meta name="description" content="{% if page.excerpt %}{{ page.excerpt | strip_html | truncate: 155 }}{% else %}{{ site.description }}{% endif %}">
   <meta property="og:title" content="{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}">
-  {% if page.share_image %}
-  <meta property="og:description" content="{{ page.description | escape }}">
-  <meta property="og:type" content="article">
-  <meta property="og:image" content="{{ page.share_image | absolute_url }}">
-  <meta property="og:image:alt" content="{{ page.share_image_alt | escape }}">
-  {% else %}
   <meta property="og:description" content="{{ site.description }}">
   <meta property="og:type" content="website">
-  {% endif %}
   <meta property="og:url" content="{{ site.url }}{{ page.url }}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
-  {% if page.article_css %}<link rel="stylesheet" href="{{ page.article_css | relative_url }}">{% endif %}
   <script>
     (function () {
       var saved = localStorage.getItem('theme');
